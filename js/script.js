@@ -77,12 +77,20 @@ console.log("--- Atividade 2: Validador de Acesso ---");
 
 // TODO: Escreva seu código da Atividade 2 abaixo:
 const usuarioLogado = true;
-const idadeUsuario = 20;
+const idadeUsuario = 18;
 const perfilUsuario = "ADMIN";
-let permissao = 
+let permissao = "ADMIN" ||  "gerente"
 
+if(usuarioLogado && idadeUsuario ) {
+      console.log("🔓 Acesso Autorizado ao Painel Administrativo!") 
+    } else {
+      console.log("🔒 Acesso Negado: Credenciais ou idade insuficientes.")
+    } 
+    
+    const tokenDigitado = "123"
+    const tokenValido = "123"
 
-
+    console.log("tokenDigitado === tokenValido")
 
 // =============================================================================
 // ATIVIDADE 3: RASTREADOR DE STATUS DE PEDIDO (SWITCH / CASE)
@@ -104,7 +112,21 @@ console.log("--- Atividade 3: Rastreamento com Switch ---");
 
 // TODO: Escreva seu código da Atividade 3 abaixo:
 
-
+const statusPedido = "PAGO";
+switch (statusPedido) {
+case "PENDENTE":
+console.log("Aguardando pagamento .");
+break;
+case "PAGO":
+console.log("Pagamento confirmado! Preparando
+envio.");
+break;
+case "ENVIADO":
+console.log("Produto em transporte.");
+break;
+default:
+console.log("Status de pedido desconhecido.");
+}
 
 
 
@@ -131,6 +153,18 @@ console.log("--- Atividade 4: Operador Ternário & Módulo ---");
 // TODO: Escreva seu código da Atividade 4 abaixo:
 
 
+const numero = 18
+
+const tipoNumero = numero % 2 === 0 ? "PAR" : "ÍMPAR";
+
+console.log('o número $(numero) é classificado como $(tipoNumero).');
+
+const quantidadeEstoque = 0;
+
+
+const avisoEstoque = quantidadeEstoque > 0 ? "Em estoque" : "Esgotado"
+
+console.log("Disponibilidade do Produto $(avisoEstoque). ")
 
 
 
